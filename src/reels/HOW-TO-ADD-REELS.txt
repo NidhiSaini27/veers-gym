@@ -1,0 +1,6 @@
+Copy your reel videos into this folder, for example:
+  reel1.mp4   reel1.jpg  (the .jpg cover is optional)
+  reel2.mp4   reel2.jpg
+They appear in the sliding gallery automatically, playing muted.
+Without a .jpg, the first frame of the video is the cover.
+Keep each file small (under about 10 MB) so the page loads fast.
